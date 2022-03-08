@@ -7,3 +7,15 @@
 1. How does someone empower themself in a digital world?
 2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+
+# Week 1
+
+# Week 2
+
+# Week 3
+
+# Week 4
+
+# Week 5
+
+# Week 6
