@@ -14,9 +14,12 @@ Come up with some thoughts on the video and be ready to discuss them as I call o
 Does the owner of the computer think this was intentional?
 - I feel like the owner of the computer doesn't think its intentional. I would hope they didn't try to discriminate against one group of people based on skin color.
 How do you think this happened?
+- Likely the people in the workspace were not diverse.
 Is this harmful? Was it intended to be harmful or exclude?
 Should it be corrected?
+- bruh
 What would you or should you do to produce a better outcome?
+- bruh
 
 **TPT 1.1: Crowdsourcing**
 CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
