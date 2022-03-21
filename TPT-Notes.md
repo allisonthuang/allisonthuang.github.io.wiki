@@ -17,9 +17,9 @@ How do you think this happened?
 - Likely the people in the workspace were not diverse.
 Is this harmful? Was it intended to be harmful or exclude?
 Should it be corrected?
-- bruh
+- Yes, it should be.
 What would you or should you do to produce a better outcome?
-- bruh
+- I can make a better effort to hire people with more diverse perspectives.
 
 **TPT 1.1: Crowdsourcing**
 CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
