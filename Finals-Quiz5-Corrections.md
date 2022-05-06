@@ -1,1 +1,1 @@
-# Finals Quiz5 Corrections: _/50
+# Finals Quiz5 Corrections: 18/25
